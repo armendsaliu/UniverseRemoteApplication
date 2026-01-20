@@ -1,0 +1,11 @@
+C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\target\release\deps\scrap-58609492d0749d95.d: C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\lib.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\ffi.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\dxgi.rs
+
+C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\target\release\deps\libscrap-58609492d0749d95.rlib: C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\lib.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\ffi.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\dxgi.rs
+
+C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\target\release\deps\libscrap-58609492d0749d95.rmeta: C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\lib.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\ffi.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\mod.rs C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\dxgi.rs
+
+C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\lib.rs:
+C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\mod.rs:
+C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\dxgi\ffi.rs:
+C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\mod.rs:
+C:\Users\armend\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scrap-0.5.0\src\common\dxgi.rs:

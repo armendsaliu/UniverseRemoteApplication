@@ -1,0 +1,1 @@
+C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\target\debug\UniverseRemoteApplication.exe: C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\src\index.html C:\Users\armend\RemoteDesktopApp\UniverseRemoteApplication\src\main.rs
