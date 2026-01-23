@@ -3,16 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Universe Remote V2</title>
+    <title>Universe Remote V3</title>
     <style>
-        body { font-family: sans-serif; text-align: center; background: #1a1a1a; color: white; margin: 0; }
-        #video-container { margin-top: 20px; }
-        img { border: 2px solid #444; max-width: 90%; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+        body { font-family: sans-serif; text-align: center; background: #1a1a1a; color: white; margin: 0; overflow: hidden;}
+        #video-container { 
+            position: relative; 
+            display: inline-block; 
+            margin-top: 20px;
+            cursor: crosshair; /* Shows we can click */
+        }
+        img { 
+            border: 2px solid #444; 
+            max-width: 90%; 
+            max-height: 80vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5); 
+            user-select: none; /* Prevent highlighting image */
+        }
         input, button { padding: 10px; font-size: 16px; margin: 5px; }
     </style>
 </head>
 <body>
-    <h1>🌌 Universe Remote </h1>
+    <h1>🌌 Universe Remote V3 (Interactive)</h1>
     
     <div id="login">
         <input type="password" id="password" placeholder="Enter Password (secret123)">
@@ -24,35 +35,55 @@
     </div>
 
     <script>
+        let ws;
+
         function connect() {
             const pass = document.getElementById('password').value;
-            // Connect to the WebSocket
-            const ws = new WebSocket("ws://" + window.location.host);
-            
+            ws = new WebSocket("ws://" + window.location.host);
             ws.binaryType = "arraybuffer";
 
             ws.onopen = function() {
                 console.log("Connected! Sending password...");
-                // CRITICAL: Must match the Rust "AUTH:" format
                 ws.send("AUTH:" + pass);
             };
 
             ws.onmessage = function(event) {
-                // If we get data, we are authenticated!
                 document.getElementById('login').style.display = 'none';
                 document.getElementById('video-container').style.display = 'block';
 
-                // Render the video frame
                 const blob = new Blob([event.data], { type: 'image/jpeg' });
                 const url = URL.createObjectURL(blob);
                 document.getElementById('stream').src = url;
             };
 
             ws.onclose = function() {
-                alert("Connection Failed. (Check Password or Server)");
+                alert("Connection Failed or Disconnected.");
                 location.reload();
             };
         }
+
+        // --- MOUSE CONTROL LOGIC ---
+        const img = document.getElementById('stream');
+
+        // Listen for clicks on the image
+        img.addEventListener('click', function(event) {
+            if (!ws || ws.readyState !== WebSocket.OPEN) return;
+
+            const rect = img.getBoundingClientRect();
+            
+            // Calculate X and Y relative to the image size
+            const x = event.clientX - rect.left;
+            const y = event.clientY - rect.top;
+
+            // Convert to Percentage (0.0 to 1.0)
+            const xPercent = x / rect.width;
+            const yPercent = y / rect.height;
+
+            // Send command: "CLICK <X_PERCENT> <Y_PERCENT>"
+            const command = `CLICK ${xPercent} ${yPercent}`;
+            console.log("Sending Click:", command);
+            ws.send(command);
+        });
     </script>
 </body>
 </html>
